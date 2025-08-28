@@ -1,0 +1,13 @@
+train: ['./datasets/train/images']
+
+# Validation images
+val: ['./datasets/val/images']
+
+# Number of Classes
+nc: 3
+
+# Names of Classes
+names:
+  - redball
+  - yellowball
+  - whiteball
